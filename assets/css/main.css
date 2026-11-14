@@ -2765,3 +2765,22 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 60%);
   font-size: 14px;
 }
+/* ===== learning / open-source pages ===== */
+.page-sub{font-size:24px;font-weight:700;color:var(--heading-color);margin:26px 0 12px;padding-left:12px;border-left:4px solid var(--accent-color)}
+.page-sub:first-child{margin-top:0}
+.check-list{list-style:none;padding:0;margin:0 0 10px}
+.check-list li{padding:6px 0;font-size:16px}
+.check-list li i{color:var(--accent-color);margin-right:8px}
+.code-block{background:#0f172a;color:#e2e8f0;border-radius:8px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.6;margin:12px 0 18px;border-left:4px solid var(--accent-color)}
+.code-block code{color:inherit;background:none;padding:0;white-space:pre}
+.step-list{padding-left:22px;margin:0 0 10px}
+.step-list li{padding:6px 0;font-size:16px}
+.side-box{background:var(--surface-color);border-radius:10px;padding:26px 24px;margin-bottom:24px;box-shadow:0 0 25px rgba(0,0,0,.08);border-top:4px solid var(--accent-color)}
+.side-box .side-icon{font-size:40px;color:var(--accent-color)}
+.side-box h4{font-size:20px;font-weight:700;color:var(--heading-color);margin:8px 0}
+.side-box p{font-size:15px;margin-bottom:16px}
+.side-links .related-chip{display:block;padding:9px 12px;margin-bottom:8px;border-radius:6px;background:color-mix(in srgb,var(--accent-color),transparent 92%);color:var(--heading-color);font-weight:600;font-size:15px}
+.side-links .related-chip i{color:var(--accent-color);margin-right:8px}
+.side-links .related-chip:hover{background:var(--accent-color);color:#fff}
+.side-links .related-chip:hover i{color:#fff}
+.clients .swiper-slide img{max-height:90px;width:auto;margin:0 auto;object-fit:contain}
