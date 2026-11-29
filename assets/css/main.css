@@ -596,6 +596,11 @@ h6 {
   padding-top: 50px;
 }
 
+.footer .social-links {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+
 .footer .social-links a {
   display: flex;
   align-items: center;
