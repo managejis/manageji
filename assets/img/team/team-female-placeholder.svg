@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Female profile placeholder">
+  <rect width="600" height="600" fill="#e9eef5"/>
+  <!-- long hair back -->
+  <path d="M170 270 C170 150 230 105 300 105 C370 105 430 150 430 270 L440 430 C440 450 420 455 400 450 L200 450 C180 455 160 450 160 430 Z" fill="#6b5b6e"/>
+  <!-- shoulders / body -->
+  <path d="M90 600 C90 500 170 450 300 450 C430 450 510 500 510 600 Z" fill="#9aa8bd"/>
+  <!-- neck -->
+  <rect x="263" y="370" width="74" height="95" rx="30" fill="#d9b49c"/>
+  <!-- face -->
+  <ellipse cx="300" cy="285" rx="92" ry="108" fill="#e6c3ab"/>
+  <!-- fringe -->
+  <path d="M205 270 C205 185 255 160 305 160 C360 160 398 195 395 270 C375 225 335 205 290 205 C250 205 220 235 205 270 Z" fill="#6b5b6e"/>
+</svg>
